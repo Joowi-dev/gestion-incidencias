@@ -1,0 +1,17 @@
+# Configuración local con credenciales
+application-local.properties
+application-local.yml
+.env
+
+# Compilación
+target/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
