@@ -77,7 +77,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"title\": \"Aifon 18\",\r\n    \"price\": 999.99,\r\n    \"category\": \"phone,\"\r\n}",
+          "raw": "{\r\n    \"title\": \"Aifon 18\",\r\n    \"price\": 999.99,\r\n    \"category\": \"phone\",\r\n}",
           "options": {
             "raw": {
               "language": "json"
