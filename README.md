@@ -11,6 +11,6 @@ Desarrollar una aplicación móvil de gestión de incidencias (CRUD) en el perio
 ## Estructura
 
 - backend/ => Conexión con la base de datos y conexión con la aplicación con API REST en Spring Boot que guarda en MySQL
-- app/ => aplicación móvil en Flutter que consume la APIuee
+- app/ => aplicación móvil en Flutter que consume la API
 
 ## EN DESARROLLO
